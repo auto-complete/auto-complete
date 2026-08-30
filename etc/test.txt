@@ -106,7 +106,7 @@ Assume:
 Expect:
     (a) If there is common-part of candidates, auto-complete expands it.
     (b) If the prefix equals to the first of candidates, auto-complete selects next candidate.
-    (c) Othewise, auto-complete expands selected candidate.
+    (c) Otherwise, auto-complete expands selected candidate.
 
 ** Type TAB while completion with ac-dwim enabled
 Assume:
@@ -119,7 +119,7 @@ Expect:
         - If its candidate has an action, the action will be invoked. ("Action1" and "Action2" have an action)
         - Expand its candidate.
     (c) If the prefix equals to the first of candidates, auto-complete selects next candidate.
-    (d) Othewise, auto-complete expands selected candidate.
+    (d) Otherwise, auto-complete expands selected candidate.
 
 ** Type RET while completion
 Expect:

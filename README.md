@@ -1,7 +1,7 @@
 > [!Important]
 >
 > **Looking for new maintainer**
-> 
+>
 > [`auto-complete`](https://github.com/auto-complete/auto-complete),
 > [`popup-el`](https://github.com/auto-complete/popup-el) and
 > [`fuzzy-el`](https://github.com/auto-complete/fuzzy-el) are looking
@@ -33,9 +33,9 @@ work.
 
 ## Screenshots
 
-| Auto Completion                   | Fuzzy Completion                         | Increamental Search                           |
+| Auto Completion                   | Fuzzy Completion                         | Incremental Search                           |
 |:----------------------------------|:-----------------------------------------|:----------------------------------------------|
-| ![](doc/ac.png "Auto Completion") | ![](doc/ac-fuzzy.png "Fuzzy Completion") | ![](doc/ac-isearch.png "Increamental Search") |
+| ![](doc/ac.png "Auto Completion") | ![](doc/ac-fuzzy.png "Fuzzy Completion") | ![](doc/ac-isearch.png "Incremental Search") |
 
 ## Install
 

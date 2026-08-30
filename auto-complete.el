@@ -107,7 +107,7 @@ An optional argument VAR is the message related to the current error."
   :group 'auto-complete)
 
 (defcustom ac-stop-flymake-on-completing t
-  "Non-nil means disble flymake temporarily on completing."
+  "Non-nil means disable flymake temporarily on completing."
   :type 'boolean
   :group 'auto-complete)
 
@@ -1929,7 +1929,7 @@ If given a prefix argument, select the previous candidate."
 ;;;; Compatibilities with other extensions
 
 (defun ac-flyspell-workaround ()
-  "Flyspell uses `sit-for' for delaying its process. Unfortunatelly,
+  "Flyspell uses `sit-for' for delaying its process. Unfortunately,
 it stops auto completion which is trigger with `run-with-idle-timer'.
 This workaround avoid flyspell processes when auto completion is being started."
   (interactive)
